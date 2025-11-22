@@ -42,23 +42,6 @@ Seamless navigation, visual cues, and intuitive reporting enhance **productivity
 
 ---
 
-## 🎨 Advanced Animations & Visual Effects
-<p align="center">
-  <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="40"/>
-</p>
-
-- **Hero & Section Headings:** Gradient shimmer, glow, and slide-in effects  
-- **Buttons:** Hover scale-up, glowing ripple, and color morph transitions  
-- **Loaders:** Animated Lottie-style spinners and skeleton screens  
-- **Content Entrance:** Fade, slide, rotate, and sequential reveal animations  
-- **Interactive Tables:** Row lift, background change, shadow on hover  
-- **Dark Mode Toggle:** Smooth theme animation with background transitions  
-- **Micro-interactions:** Icon bounces, subtle ticks, and confirmation animations  
-- **Parallax Layering:** Multi-layer movement for immersive depth  
-- **Sequential Element Reveal:** Staggered content load on scroll  
-
----
-
 ## 🛠 Technology Stack
 <p align="center">
   <img src="https://media.giphy.com/media/U3qYN8S0j3bpK/giphy.gif" width="40"/>
