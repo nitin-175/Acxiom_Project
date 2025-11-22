@@ -1,0 +1,95 @@
+﻿@{
+    ViewBag.Title = "Landing Page";
+}
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        overflow: hidden;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Background Video */
+    .bg-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -2;
+        filter: brightness(60%) blur(1px);
+    }
+
+    /* Dark Overlay */
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.35);
+        z-index: -1;
+    }
+
+    /* Luxury Glass-Effect Container */
+    .landing-container {
+        text-align: center;
+        margin-top: 200px;
+        color: white;
+    }
+
+    h1 {
+        font-size: 68px;
+        font-weight: 800;
+        text-shadow: 0 0 20px rgba(0,0,0,0.7);
+        letter-spacing: 2px;
+        margin-bottom: 40px;
+    }
+
+    .landing-buttons a {
+        padding: 14px 40px;
+        margin: 15px;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: 600;
+        border-radius: 12px;
+        color: white;
+        backdrop-filter: blur(8px);
+        border: 2px solid rgba(255,255,255,0.4);
+        transition: 0.3s;
+    }
+
+    .btn-login {
+        background: rgba(0,123,255,0.45);
+    }
+
+    .btn-signup {
+        background: rgba(40,167,69,0.45);
+    }
+
+    .landing-buttons a:hover {
+        background: rgba(255,255,255,0.85);
+        color: black;
+        border-color: white;
+        transform: translateY(-4px);
+    }
+</style>
+
+<!-- Premium Stock Video Background -->
+<video autoplay muted loop playsinline class="bg-video">
+    <source src="https://www.pexels.com/download/video/3249940/" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="landing-container">
+    <h1>Welcome To Acxiom</h1>
+
+    <div class="landing-buttons">
+        <a href="/Auth/Login" class="btn-login">Login</a>
+        <a href="/Auth/Signup" class="btn-signup">Signup</a>
+    </div>
+</div>

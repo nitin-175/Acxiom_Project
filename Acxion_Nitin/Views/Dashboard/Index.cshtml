@@ -1,0 +1,199 @@
+﻿@model Acxion_Nitin.Models.CRMReportViewModel
+@{
+    Layout = "_DashboardLayout";
+}
+
+<style>
+
+    body {
+        background: #f0f4ff;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .page-container {
+        max-width: 1250px;
+        margin: 0 auto;
+        padding-bottom: 40px;
+    }
+
+    /* Luxury Section Title */
+    .lux-title {
+        padding: 25px 35px;
+        margin-top: 10px;
+        font-size: 26px;
+        font-weight: 700;
+        color: #1a2b48;
+        background: linear-gradient(145deg, #ffffff, #f0f4ff);
+        border-radius: 15px;
+        box-shadow: 8px 8px 20px rgba(0,0,0,0.09), -4px -4px 10px rgba(255,255,255,0.7);
+        letter-spacing: 0.3px;
+    }
+
+    /* Luxury Stat Grid */
+    .stats-grid {
+        display: flex;
+        gap: 25px;
+        margin: 30px 0;
+    }
+
+    .stat-card {
+        flex: 1;
+        padding: 35px 30px;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1), inset 0 0 20px rgba(255,255,255,0.3);
+        transition: 0.35s ease;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15), inset 0 0 25px rgba(255,255,255,0.4);
+        }
+
+        .stat-card h5 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #2f405c;
+            margin-bottom: 10px;
+        }
+
+    .stat-value {
+        font-size: 48px;
+        font-weight: 800;
+    }
+
+    /* Luxury Boxes */
+    .lux-box {
+        background: rgba(255, 255, 255, 0.75);
+        backdrop-filter: blur(14px);
+        padding: 30px 30px;
+        border-radius: 18px;
+        margin-bottom: 35px;
+        box-shadow: 0 8px 22px rgba(0,0,0,0.08), inset 0 0 20px rgba(255,255,255,0.3);
+    }
+
+        .lux-box h4 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 18px;
+            color: #24334d;
+        }
+
+    /* Premium Tables */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 15px;
+    }
+
+    thead tr {
+        background: linear-gradient(90deg, #2b4c7e, #315f9e);
+        color: white;
+        border-radius: 8px;
+    }
+
+    thead th {
+        padding: 14px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    tbody tr {
+        border-bottom: 1px solid #e6e9ef;
+        transition: 0.2s;
+    }
+
+        tbody tr:hover {
+            background: #f3f6ff;
+            transform: scale(1.003);
+        }
+
+    td {
+        padding: 12px 14px;
+        color: #2e3c52;
+        font-weight: 500;
+    }
+
+</style>
+
+
+<div class="page-container">
+
+    <!-- Luxury Title -->
+    <div class="lux-title">
+        CRM Summary Report
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h5>Total Customers</h5>
+            <div class="stat-value" style="color:#1e80ff;">
+                @Model.TotalCustomers
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <h5>Total Employees</h5>
+            <div class="stat-value" style="color:#22c55e;">
+                @Model.TotalEmployees
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Customers -->
+    <div class="lux-box">
+        <h4>Recent Customers</h4>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var c in Model.RecentCustomers)
+                {
+                    <tr>
+                        <td>@c.Name</td>
+                        <td>@c.Email</td>
+                        <td>@c.Phone</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Recent Employees -->
+    <div class="lux-box">
+        <h4>Recent Employees</h4>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Position</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var e in Model.RecentEmployees)
+                {
+                    <tr>
+                        <td>@e.Name</td>
+                        <td>@e.Email</td>
+                        <td>@e.Phone</td>
+                        <td>@e.Position</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</div>

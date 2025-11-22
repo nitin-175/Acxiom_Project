@@ -1,0 +1,116 @@
+﻿@model Acxion_Nitin.Models.UserLogin
+
+@{
+    ViewBag.Title = "Signup";
+}
+
+<style>
+    /* Full height for proper centering */
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    }
+
+    /* Full screen wrapper to center content */
+    .page-wrapper {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center; /* horizontal center */
+        align-items: center; /* vertical center */
+    }
+
+    .signup-card {
+        width: 380px;
+        padding: 30px;
+        border-radius: 12px;
+        background: rgba(255,255,255,0.95);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        color: #333;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 25px;
+        font-weight: 600;
+        color: #333;
+    }
+
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: 500;
+        text-align: left;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 12px;
+        margin-top: 5px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+        .form-control:focus {
+            border-color: #ff7e5f;
+            outline: none;
+        }
+
+    .btn-success {
+        width: 100%;
+        margin-top: 20px;
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        background: linear-gradient(90deg, #ff7e5f, #feb47b);
+        color: #fff;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+    }
+
+        .btn-success:hover {
+            background: linear-gradient(90deg, #feb47b, #ff7e5f);
+        }
+
+    .footer-text {
+        margin-top: 15px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+        .footer-text a {
+            color: #2575fc;
+            text-decoration: none;
+        }
+
+            .footer-text a:hover {
+                text-decoration: underline;
+            }
+</style>
+
+<div class="page-wrapper">
+    <div class="signup-card">
+        <h2>Create Account</h2>
+        <form asp-action="Signup" method="post">
+            <label>Name</label>
+            <input asp-for="Name" class="form-control" placeholder="Enter Full Name" />
+
+            <label>Email</label>
+            <input asp-for="Email" class="form-control" placeholder="Enter Email Address" />
+
+            <label>Password</label>
+            <input asp-for="Password" type="password" class="form-control" placeholder="Create Password" />
+
+            <button type="submit" class="btn-success">Sign Up</button>
+        </form>
+        <div class="footer-text">
+            Already have an account? <a href="/Auth/Login">Login</a>
+        </div>
+    </div>
+</div>

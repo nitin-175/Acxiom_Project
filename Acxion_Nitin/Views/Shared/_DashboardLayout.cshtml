@@ -1,0 +1,147 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Dashboard</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        :root {
+            --topbar: #12d1f0; /* turquoise */
+            --sidebar: #05284a; /* deep navy */
+            --page-bg: #f3f6fb;
+            --card-bg: #fff;
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, Arial, sans-serif;
+            background: var(--page-bg);
+        }
+
+        .topbar {
+            background: var(--topbar);
+            padding: 16px 28px;
+            font-size: 26px;
+            font-weight: 700;
+            color: #000;
+            box-shadow: 0 2px 0 rgba(0,0,0,0.05);
+        }
+
+        .layout {
+            display: flex;
+            min-height: calc(100vh - 56px);
+        }
+
+        .sidebar {
+            width: 220px;
+            background: var(--sidebar);
+            color: #fff;
+            padding: 28px 18px;
+        }
+
+            .sidebar h3 {
+                margin-top: 0;
+                margin-bottom: 24px;
+                font-size: 20px;
+            }
+
+            .sidebar a {
+                display: block;
+                color: #dbe9ff;
+                text-decoration: none;
+                padding: 10px 6px;
+                border-radius: 6px;
+                margin-bottom: 8px;
+                font-weight: 500;
+            }
+
+                .sidebar a:hover {
+                    background: rgba(255,255,255,0.04);
+                    color: #fff;
+                }
+
+        .main {
+            flex: 1;
+            padding: 28px;
+        }
+
+        .card-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 26px;
+        }
+
+        .stat-card {
+            flex: 1;
+            background: var(--card-bg);
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(11,24,40,0.06);
+        }
+
+            .stat-card h5 {
+                margin: 0;
+                color: #222;
+                font-weight: 600;
+            }
+
+        .stat-value {
+            font-size: 34px;
+            margin-top: 14px;
+            font-weight: 700;
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(11,24,40,0.06);
+            margin-bottom: 26px;
+        }
+
+        .table-simple {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+            .table-simple th, .table-simple td {
+                padding: 12px 10px;
+                border-bottom: 1px solid #ececec;
+                text-align: left;
+            }
+
+        .small-muted {
+            color: #6b7280;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        Acxiomconsulting
+        <span style="float:right; font-size:14px; color:#222; font-weight:600; margin-top:4px;">
+            Admin &nbsp; <img src="/images/imm.jpg" style="width:36px;height:36px;border-radius:50%;vertical-align:middle;border:2px solid #fff;" />
+        </span>
+    </div>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <h3>CRM Dashboard</h3>
+            <a href="/Dashboard/Index">Dashboard</a>
+            <a href="/Customer/Index">Customers</a>
+            <a href="/Employee/Index">Employees</a>
+            <a href="/Settings/Index">Settings</a>
+        </aside>
+
+        <div class="main">
+            @RenderBody()
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

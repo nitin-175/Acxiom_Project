@@ -1,0 +1,79 @@
+﻿@model Acxion_Nitin.Models.Customer
+@{
+    Layout = "_DashboardLayout";
+}
+
+<style>
+    .card-premium {
+        max-width: 550px;
+        padding: 28px;
+        margin-top: 20px;
+        background: white;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+        border: 1px solid #e8e8e8;
+    }
+
+    h2 {
+        font-weight: 700;
+        color: #022b55;
+        margin-bottom: 18px;
+    }
+
+    label {
+        font-weight: 600;
+        margin-top: 12px;
+        color: #022b55;
+    }
+
+    .form-control {
+        padding: 12px;
+        border-radius: 10px;
+        border: 1px solid #cdd4da;
+        margin-top: 6px;
+        transition: 0.2s ease;
+    }
+
+        .form-control:focus {
+            border-color: #0d6efd;
+            box-shadow: 0 0 6px rgba(13,110,253,0.25);
+        }
+
+    .btn-premium {
+        margin-top: 22px;
+        padding: 12px;
+        width: 100%;
+        background: #0d6efd;
+        border-radius: 10px;
+        font-size: 17px;
+        font-weight: 600;
+        border: none;
+        color: white;
+        transition: 0.25s;
+    }
+
+        .btn-premium:hover {
+            background: #0b5ed7;
+            transform: translateY(-2px);
+            box-shadow: 0 7px 14px rgba(0,0,0,0.15);
+        }
+</style>
+
+<div class="card-premium">
+    <h2>Add Customer</h2>
+
+    <form asp-action="Add" method="post">
+
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" placeholder="Enter customer name" />
+
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" placeholder="Enter customer email" />
+
+        <label>Phone</label>
+        <input asp-for="Phone" class="form-control" placeholder="Enter phone number" />
+
+        <button type="submit" class="btn-premium">Save Customer</button>
+
+    </form>
+</div>

@@ -1,0 +1,375 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\employee\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\employee\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\auth\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\auth\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\settings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\settings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\customer\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\customer\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\auth\\landing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\auth\\landing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\shared\\_dashboardlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\shared\\_dashboardlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Migrations\\20251121161601_UpdateEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Acxion_Nitin\\Migrations\\20251121161601_UpdateEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\models\\crmreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\models\\crmreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|c:\\users\\durgesh kumar maurya\\source\\repos\\acxion_nitin\\acxion_nitin\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A5A2795-0C95-41AF-91DC-CAA8F1DA5C63}|Acxion_Nitin\\Acxion_Nitin.csproj|solutionrelative:acxion_nitin\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Landing.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Auth\\Landing.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Auth\\Landing.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Auth\\Landing.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Auth\\Landing.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAUwFIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T16:37:05.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251121161601_UpdateEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Migrations\\20251121161601_UpdateEmployee.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Migrations\\20251121161601_UpdateEmployee.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Migrations\\20251121161601_UpdateEmployee.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Migrations\\20251121161601_UpdateEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:16:01.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SettingsController.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\SettingsController.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Controllers\\SettingsController.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\SettingsController.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Controllers\\SettingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:06:51.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Settings\\Index.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Settings\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Settings\\Index.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Settings\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T16:06:15.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAxwCkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:58:10.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAADwv2sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:57:15.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Employee\\Add.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Employee\\Add.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Employee\\Add.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Employee\\Add.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:57:09.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:56:52.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Customer\\Add.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Customer\\Add.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Customer\\Add.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Customer\\Add.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:56:41.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CRMReportViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\CRMReportViewModel.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Models\\CRMReportViewModel.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\CRMReportViewModel.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Models\\CRMReportViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:53:04.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_DashboardLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Shared\\_DashboardLayout.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Shared\\_DashboardLayout.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Shared\\_DashboardLayout.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Shared\\_DashboardLayout.cshtml",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAQwIUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:52:07.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAxwMcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:44:25.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:43:53.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Auth\\Signup.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Auth\\Signup.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Auth\\Signup.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Auth\\Signup.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAxwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:41:44.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\Customer.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T06:37:18.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\Employee.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T06:36:48.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T04:55:21.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Acxion_Nitin\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAxwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T01:23:03.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:54:47.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:51:33.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\UserLogin.cs",
+              "RelativeDocumentMoniker": "Acxion_Nitin\\Models\\UserLogin.cs",
+              "ToolTip": "C:\\Users\\Durgesh kumar maurya\\source\\repos\\Acxion_Nitin\\Acxion_Nitin\\Models\\UserLogin.cs",
+              "RelativeToolTip": "Acxion_Nitin\\Models\\UserLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T05:50:30.505Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
